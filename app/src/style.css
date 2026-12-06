@@ -110,3 +110,5 @@
 .flex-summary span{background:#203428;padding:5px 8px;border-radius:6px;font-size:12px}
 .flex-summary p{font-size:13px;margin:10px 0 0}
 @media(max-width:600px){.plan-switch{gap:6px}.plan-switch label{margin-left:0}.plan-switch button{padding:7px 10px}.flex-modern .exercise-motion{width:92px;min-width:92px;height:112px}.flex-modern .exercise-info{padding:8px}.flex-modern .exercise-specs{flex-wrap:wrap}}
+
+.training-section{grid-column:1/-1;font-size:15px;margin:12px 0 2px;color:var(--gold)}.load-step{border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--red);min-width:32px;min-height:32px;font-weight:800}.load-row{flex-wrap:wrap;gap:6px}.flex-summary{background:var(--panel);border-color:var(--line)}.flex-summary span{background:var(--panel);border:1px solid var(--line)}.flex-summary details{margin-top:10px}.flex-summary details>div{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
