@@ -95,19 +95,36 @@
 .plan-switch button[aria-pressed=true]{background:var(--red);color:white}
 .plan-switch label{margin-left:auto;display:flex;align-items:center;gap:8px}
 .plan-switch select{background:var(--panel);color:inherit;border:1px solid var(--line);border-radius:8px;padding:7px}
-.flex-modern{--red:#22c55e;--red2:#15803d;--gold:#86efac;--panel:#131d18;--line:#293a30;background:#0c120f}
-.flex-modern .sidebar,.flex-modern .bottom-nav{background:#101a14}
-.flex-modern .primary-btn{background:linear-gradient(110deg,#15803d,#166534);box-shadow:none}
-.flex-modern .nav-button.active,.flex-modern .day-btn.selected{background:#183c27;color:#86efac;border-color:#22c55e}
+.app-shell[data-plan-days="3"] { --plan-accent: #60a5fa; }
+.app-shell[data-plan-days="4"] { --plan-accent: #fbbf24; }
+.app-shell:is([data-plan-days="3"],[data-plan-days="4"]) {
+  --red: var(--plan-accent);
+  --red2: var(--plan-accent);
+  --gold: var(--plan-accent);
+}
+.flex-modern{background:#09090a}
+.app-shell:is([data-plan-days="3"],[data-plan-days="4"]) :is(.primary-btn,.plan-switch button[aria-pressed=true]) {
+  background: var(--plan-accent);
+  color:#09090a;
+  box-shadow:none;
+}
+.app-shell:is([data-plan-days="3"],[data-plan-days="4"]) :is(.nav-button.active,.day-btn.selected) {
+  background:color-mix(in srgb,var(--plan-accent) 15%,#141416);
+  color:var(--plan-accent);
+  outline-color:var(--plan-accent);
+}
+.app-shell:is([data-plan-days="3"],[data-plan-days="4"]) :is(.day-btn.selected b,.text-btn) {
+  color:var(--plan-accent);
+}
 .flex-modern .exercise-grid{display:grid;grid-template-columns:1fr;gap:8px}
-.flex-modern .exercise-card{display:flex;min-width:0;background:#131d18;border-color:#293a30}
+.flex-modern .exercise-card{display:flex;min-width:0}
 .flex-modern .exercise-motion{width:128px;min-width:128px;height:128px;flex-shrink:0}
 .flex-modern .exercise-info{flex:1;min-width:0}
-.flex-modern .progress-line>span{background:#22c55e}
-.flex-summary{background:#131d18;border:1px solid #293a30;border-radius:12px;padding:12px;margin:12px 0}
+.app-shell:is([data-plan-days="3"],[data-plan-days="4"]) .progress-line>span{background:var(--plan-accent)}
+.flex-summary{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;margin:12px 0}
 .flex-summary h3{margin:0 0 8px;font-size:14px}
 .flex-summary>div{display:flex;gap:8px;flex-wrap:wrap}
-.flex-summary span{background:#203428;padding:5px 8px;border-radius:6px;font-size:12px}
+.flex-summary span{background:#29292d;padding:5px 8px;border-radius:6px;font-size:12px}
 .flex-summary p{font-size:13px;margin:10px 0 0}
 @media(max-width:600px){.plan-switch{gap:6px}.plan-switch label{margin-left:0}.plan-switch button{padding:7px 10px}.flex-modern .exercise-motion{width:92px;min-width:92px;height:112px}.flex-modern .exercise-info{padding:8px}.flex-modern .exercise-specs{flex-wrap:wrap}}
 
