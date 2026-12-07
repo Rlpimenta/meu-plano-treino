@@ -128,6 +128,58 @@
 .flex-summary p{font-size:13px;margin:10px 0 0}
 @media(max-width:600px){.plan-switch{gap:6px}.plan-switch label{margin-left:0}.plan-switch button{padding:7px 10px}.flex-modern .exercise-motion{width:92px;min-width:92px;height:112px}.flex-modern .exercise-info{padding:8px}.flex-modern .exercise-specs{flex-wrap:wrap}}
 
+.plan-sequence {
+  margin-bottom:16px;
+  padding:12px 14px;
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:14px;
+}
+.plan-sequence h2 { margin:0 0 8px; font-size:14px; }
+.plan-sequence ol { display:flex; flex-wrap:wrap; gap:6px 12px; list-style:none; margin:0; padding:0; }
+.plan-sequence li { padding:5px 8px; border-radius:8px; font-size:12px; color:#c5c5c9; }
+.plan-sequence li span { margin-right:4px; font-weight:800; }
+.plan-sequence li[aria-current="step"] {
+  color:var(--plan-accent);
+  background:color-mix(in srgb,var(--plan-accent) 15%,#141416);
+}
+.app-shell:is([data-plan-days="3"],[data-plan-days="4"]) .tabs button.active {
+  color:var(--plan-accent);
+  border-color:var(--plan-accent);
+  background:color-mix(in srgb,var(--plan-accent) 15%,#141416);
+}
+.external-shortcuts {
+  position:fixed;
+  bottom:calc(92px + env(safe-area-inset-bottom));
+  left:16px;
+  right:16px;
+  z-index:11;
+  display:flex;
+  justify-content:space-between;
+  pointer-events:none;
+}
+.muscle-groups { margin:8px 0; font-size:12px; color:#d5d5da; }
+.muscle-groups summary { width:fit-content; cursor:pointer; padding:5px 0; color:var(--gold); }
+.muscle-groups p { margin:6px 0; line-height:1.45; }
+.muscle-diagrams { display:flex; flex-wrap:wrap; gap:8px 16px; }
+.muscle-diagrams figure { margin:6px 0 2px; text-align:center; }
+.muscle-diagrams figcaption { color:#b5b5bc; font-size:11px; }
+.body-outline { fill:#27272c; stroke:#777780; stroke-width:1; }
+.muscle-primary { fill:var(--red); }
+.muscle-secondary { fill:var(--red); opacity:.5; }
+.muscle-key { display:inline-block; width:9px; height:9px; border-radius:50%; background:var(--red); margin-right:3px; }
+
+@media(max-width:700px) {
+  .external-shortcuts {
+    position:static;
+    justify-content:center;
+    gap:16px;
+    padding:0 14px 16px;
+  }
+  .day-list { grid-template-columns:repeat(var(--day-columns),minmax(0,1fr)); }
+  .day-btn span { max-height:none; overflow:visible; overflow-wrap:anywhere; line-height:1.2; }
+}
+
 .training-section{grid-column:1/-1;font-size:15px;margin:12px 0 2px;color:var(--gold)}.load-step{border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--red);min-width:32px;min-height:32px;font-weight:800}.load-row{flex-wrap:wrap;gap:6px}.flex-summary{background:var(--panel);border-color:var(--line)}.flex-summary span{background:var(--panel);border:1px solid var(--line)}.flex-summary details{margin-top:10px}.flex-summary details>div{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 
 .quick-plan{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0}.quick-plan label{display:flex;align-items:center;gap:8px;font-size:13px}.quick-plan select{background:var(--panel);color:inherit;border:1px solid var(--line);border-radius:8px;padding:8px}.quick-plan small{color:var(--muted)}.progress-hint{display:block;color:var(--gold);padding:8px 0}
