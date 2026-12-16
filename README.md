@@ -21,6 +21,9 @@ Dashboard, seis treinos, cartões de exercícios com demonstrações em moviment
 
 O plano inclui Cable Hip Adduction em D2 (2 séries de 12–15 por lado). Alternativas e substituições são temporárias para a sessão.
 
+Os planos de 3, 4 e 5 dias têm seleção independente; D6 é opcional no plano de 5 dias. As janelas podem ser fechadas com Escape e a reordenação pode utilizar as setas do teclado.
+
 ## Dados e imagens
 
 Os registos ficam no armazenamento local deste navegador e dispositivo; não sincronizam automaticamente entre dispositivos. Exporta uma cópia antes de trocar de navegador ou dispositivo. As demonstrações de exercício requerem ligação à internet.
+

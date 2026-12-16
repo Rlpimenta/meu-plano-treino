@@ -183,3 +183,14 @@
 .training-section{grid-column:1/-1;font-size:15px;margin:12px 0 2px;color:var(--gold)}.load-step{border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--red);min-width:32px;min-height:32px;font-weight:800}.load-row{flex-wrap:wrap;gap:6px}.flex-summary{background:var(--panel);border-color:var(--line)}.flex-summary span{background:var(--panel);border:1px solid var(--line)}.flex-summary details{margin-top:10px}.flex-summary details>div{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 
 .quick-plan{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0}.quick-plan label{display:flex;align-items:center;gap:8px;font-size:13px}.quick-plan select{background:var(--panel);color:inherit;border:1px solid var(--line);border-radius:8px;padding:8px}.quick-plan small{color:var(--muted)}.progress-hint{display:block;color:var(--gold);padding:8px 0}
+
+
+
+/* Acessibilidade: foco visível, sem interferir com a identidade visual. */
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+    outline: 2px solid #f6cf68;
+    outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
